@@ -1,6 +1,4 @@
-Welcome to the backend-papers wiki!
-
-# Planned Topics
+# Learn and Grow
 
 ## Java:
 
@@ -33,13 +31,19 @@ Welcome to the backend-papers wiki!
 
 ## Nodejs/Js:
 
-* Functions - Closure, Callback, First-class functions, Higher-order functions
-* Bundling - Grunt, Gulp, Webpack, Parcel, Rollup
-* Node, NPM, Yarn
-* CSS, SASS vs SCSS, LESS, BEM, JSS
-* Memory Allocation, Heap, Stack
-* Observer (As we are mostly using in our projects without knowing fully)
-* Async interaction
-* Demo Media queries - a real example from your projects
-* CSS positioning techniques
-* Javascript debugging techniques
+| S.No  | Topic | Educator | Date | Status |
+| ------|------- | --------|----- |----- |
+| 1  | v8 Engine introduction | @Karthik | none |Completed |
+| 2  | Browser Internals | @Karthik | none |Completed |
+| 3  | Nodejs Introduction | @Karthik | none |Completed |
+| 4  | Prototype & Prototype Chain | @Naveen | none |Completed |
+| 5  | Functions - Closure, Callback, First-class functions, Higher-order functions | none | none | Pending |
+| 6  | Bundling - Grunt, Gulp, Webpack, Parcel, Rollup | none | none | Pending |
+| 7  | Node, NPM, Yarn | none | none | Pending |
+| 8  |  CSS, SASS vs SCSS, LESS, BEM, JSS | none | none | Pending |
+| 9  |   Observer | @Shankar | none | Pending |
+| 10  |  Async interaction | @Karthik | none | Pending |
+| 11  |  Redux | @Karthik | none | Pending |
+| 12  |  Demo Media queries  | none | none | Pending |
+| 12  |  CSS positioning techniques  | none | none | Pending |
+| 12  |  Javascript debugging techniques  | none | none | Pending |
