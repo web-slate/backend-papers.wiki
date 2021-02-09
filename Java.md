@@ -25,3 +25,6 @@
 | 14  | Design Patterns | @Niranjana | 9th Feb 2021 |Pending |none |
 |   | _Intro to design patterns_| @Niranjana | 9th Feb 2021 |Pending |none |
 |   | _Singleton pattern and the ways to implement it_| @Niranjana | 9th Feb 2021 |Pending |none |
+| 15  | Collections and use cases | none | none |Pending |none |
+| 16  | Why Pojo? | none | none |Pending |none |
+| 17  | Async Operations | none | none |Pending |none |
