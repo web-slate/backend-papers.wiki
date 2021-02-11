@@ -16,6 +16,9 @@
 |   | _Dependency Management_ | |  | | |
 | 10  | Build Tools | @jpukg | none |Completed |none |
 |   | _Advanced Maven_|  |  | | |
+
+Artifacts:
+https://www.youtube.com/watch?v=D1sRK8JLCQ4&feature=em-lbrm&ab_channel=IntelliJIDEAbyJetBrains
 |   | _Gradle_|  |  | | |
 |   | _Ant_|  |  | | |
 |   | _Difference between Ant, maven, and Gradle_|  |  | | |
