@@ -6,7 +6,7 @@
 | 2  | Browser Internals | @Karthik | none |Completed |none |
 | 3  | Nodejs Introduction | @Karthik | none |Completed |none |
 | 4  | Prototype & Prototype Chain | @Naveen | none |Completed |none |
-| 5  | Functions - Closure, Callback, First-class functions, Higher-order functions | none | none | Pending |none |
+| 5  | Functions - Closure, Callback, First-class functions, Higher-order functions | @Shankar | 12 Feb 2021 | Completed |none |
 | 6  | Bundling - Grunt, Gulp, Webpack, Parcel, Rollup | none | none | Pending |none |
 | 7  | Node, NPM, Yarn | none | none | Pending |none |
 | 8  |  CSS, SASS vs SCSS, LESS, BEM, JSS | none | none | Pending |none |
