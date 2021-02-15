@@ -10,8 +10,8 @@
 | 6  | Bundling - Grunt, Gulp, Webpack, Parcel, Rollup | none | none | Pending |none |
 | 7  | Node, NPM, Yarn | none | none | Pending |none |
 | 8  |  CSS, SASS vs SCSS, LESS, BEM, JSS | none | none | Pending |none |
-| 9  |   Observer | @Shankar | Completed | 10 Feb 2021 |none |
-| 10  |  Async interaction | @Karthik | Completed | 10 Feb 2021 |none |
+| 9  |   Observer | @Shankar | 10 Feb 2021 | Completed |none |
+| 10  |  Async interaction | @Karthik | 10 Feb 2021 | Completed |none |
 | 11  |  Redux | @Karthik | none | Pending |none |
 | 12  |  Demo Media queries  | none | none | Pending |none |
 | 12  |  CSS positioning techniques  | none | none | Pending |none |
